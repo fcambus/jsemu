@@ -68,6 +68,7 @@ adding them to the collection: the source for this page is available on
 - [PDP-11 Emulator](http://pdp11.aiju.de/) - A JavaScript PDP-11 emulator running UNIX Sixth Edition. By Julius Schmidt
   - [with teletype](https://pavel-krivanek.github.io/pdp11/) - PDP-11 emulator with teletype interface
 - [pdp11-js](https://takahirox.github.io/pdp11-js/unixv6.html) - PDP-11 emulator with UNIX V6. By Takahiro Aoyagi ([Source](https://github.com/takahirox/pdp11-js))
+- [Rusty 8](https://bonkzwonil.github.io/Rusty8/) - PDP-8 emulator for wasm and terminal. Runs 100% in browser with Blinkenlights and visible Tape and Paperpunch Operation :) , by Mathias Menzel-Nielsen [source](https://github.com/bonkzwonil/Rusty8)
 
 ## Nintendo
 
